@@ -4,7 +4,6 @@
 ![Compilador](https://img.shields.io/badge/Compilador-GCC-yellow?logo=gnu)
 ![Ambiente](https://img.shields.io/badge/Ambiente-Dev%20C%2B%2B%20%7C%20VS%20Code-007ACC?logo=visualstudiocode&logoColor=white)
 ![Instituição](https://img.shields.io/badge/Institui%C3%A7%C3%A3o-UNEB-green)
-![Licença](https://img.shields.io/badge/Licen%C3%A7a-Educacional%20%2F%20MIT-brightgreen)
 ![Status](https://img.shields.io/badge/Status-100%25%20Conclu%C3%ADdo-success)
 
 > Repositório contendo resoluções completas e gabaritos conceituais para as listas de exercícios do componente curricular de **Introdução a Estrutura de Dados** do curso de Bacharelado em Engenharia de Software da **Universidade do Estado da Bahia (UNEB)**, implementadas no padrão **C99**.
