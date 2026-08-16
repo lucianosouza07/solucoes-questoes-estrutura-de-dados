@@ -157,12 +157,6 @@ A recursão é explorada como técnica fundamental de decomposição de problema
 
 ---
 
-## Licença
-
-Este projeto está sob a licença de uso educacional e livre distribuição **MIT License**. Sinta-se livre para utilizar, estudar, modificar e compartilhar os códigos para fins acadêmicos e pedagógicos.
-
----
-
 ## Autoria
 
 Desenvolvido por **Luciano Souza**, discente do curso de Bacharelado em Engenharia de Software da Universidade do Estado da Bahia (UNEB).
