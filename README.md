@@ -2,7 +2,7 @@
 
 ![Linguagem](https://img.shields.io/badge/Linguagem-C99-00599C?logo=c&logoColor=white)
 ![Compilador](https://img.shields.io/badge/Compilador-GCC-yellow?logo=gnu)
-![Ambiente](https://img.shields.io/badge/Ambiente-Dev%20C%2B%2B%20%7C%20VS%20Code-007ACC?logo=visualstudiocode&logoColor=white)
+![Ambiente](https://img.shields.io/badge/Ambiente-Dev%20C%2B%2B-007ACC?logo=visualstudiocode&logoColor=white)
 ![Instituição](https://img.shields.io/badge/Institui%C3%A7%C3%A3o-UNEB-green)
 ![Status](https://img.shields.io/badge/Status-100%25%20Conclu%C3%ADdo-success)
 
