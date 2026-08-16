@@ -1,0 +1,1 @@
+14. C) o quick sort particiona os itens em dois segmentos separados por um elemento pivô e ordena-os recursivamente.
